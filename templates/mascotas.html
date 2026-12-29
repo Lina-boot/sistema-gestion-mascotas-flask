@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+
+    <title>MASCOTAS</title>
+    
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<h1>Registro de mascotas</h1>
+
+
+ <form method="post">
+<input type="text" name="nombre" placeholder="Nombre" required>
+<input type="text" name="especie" placeholder="Especie" required>
+
+<button type="submit">
+    Guardar
+
+</button>
+
+ </form>
+ 
+ 
+
+
+<div class="contenedor-tabla">
+     <h2>Lista de mascotas</h2>
+
+<table border="1">
+
+    <tr>
+
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Especie</th>
+        <th>Acciones</th>
+
+    </tr>
+
+    {% for mascota in mascotas %}
+
+    <tr>
+
+        <td>{{ mascota[0] }}</td>
+        <td>{{ mascota[1] }}</td>
+        <td>{{ mascota[2] }}</td>
+        
+
+        <td>
+
+            <a href="/editar/{{ mascota[0] }}">
+                Editar
+            </a>
+
+            <a href="/eliminar/{{ mascota[0] }}">
+                Eliminar
+            </a>
+
+        </td>
+
+    </tr>
+
+    {% endfor %}
+
+</table>
+</div>
+
+</body>
+
+
+</html>

@@ -1,0 +1,110 @@
+body {
+
+    background-image:url("mascotas.webp");
+    font-family: decorative;
+    padding: 20px;
+    text-align: center;
+      
+}
+
+
+h1 {
+
+    color: rgb(79, 19, 88);
+
+}
+
+li {
+
+    margin: 25px;
+}
+
+form {
+
+    margin-bottom: 20px;
+}
+
+
+input {
+
+    padding: 10px;
+
+    margin: 5px;
+}
+
+
+button {
+
+    padding: 10px;
+     border: 0;
+  line-height: 2.5;
+  padding: 0 20px;
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  border-radius: 10px;
+  background-color: rgb(159, 31, 148);
+  background-image: linear-gradient(
+    to top left,
+    rgb(0 0 0 / 0.2),
+    rgb(0 0 0 / 0.2) 30%,
+    transparent
+  );
+  box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.6),
+    inset -2px -2px 3px rgb(0 0 0 / 0.6);
+}
+
+
+li {
+
+    margin: 10px;
+}
+
+h2{
+    color: rgb(3, 3, 3); 
+}
+
+.contenedor-tabla {
+
+    width: 70%;
+
+    height: 400px;
+
+    margin: auto;
+
+    overflow-y: auto;
+
+    background-color: rgba(255,255,255,0.3);
+
+}
+
+table{
+
+background-color: rgb(141, 12, 146);
+width: 100%;
+margin: 0 auto;
+border-collapse: collapse;
+border-spacing: 2px;
+  border-collapse: separate;
+  border-spacing: 3px;
+  
+}
+
+th{
+
+    background-color: bisque;
+    color: rgb(42, 24, 116);
+    height: 30px;
+    position: sticky;
+    top: 0;
+}
+
+th,td{
+
+    background-color: gray;
+    padding: 10px;
+    border: 1px solid black;
+   
+}
